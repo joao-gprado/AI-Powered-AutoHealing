@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portal Corporativo - Acesso Restrito</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="header">
+        <div class="logo">Teste de Software</div>
+        <nav class="header-nav">
+            <button id="nav-home">Home</button>
+            <button id="nav-suporte">Suporte</button>
+            <button id="btn-header-login" class="login-shortcut">Entrar</button>
+        </nav>
+    </header>
+
+    <div class="container">
+        <div class="login-box">
+            <h2>Acesse sua conta</h2>
+            <p style="color: #666; margin-bottom: 25px;">Insira suas credenciais abaixo para continuar.</p>
+            
+            <form id="form-autenticacao" onsubmit="event.preventDefault(); alert('Login efetuado com sucesso!');">
+                <div class="form-group">
+                    <label for="email_input">E-mail Corporativo</label>
+                    <input type="email" id="email_input" placeholder="nome@empresa.com" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="pass_input">Senha de Acesso</label>
+                    <input type="password" id="pass_input" placeholder="••••••••" required>
+                    <div style="text-align: right; margin-top: 5px;">
+                        <a href="#" id="link-esqueci-senha" style="font-size: 12px; color: #0056b3;">Esqueceu a senha?</a>
+                    </div>
+                </div>
+
+                <button type="submit" id="submit-auth-form-2026" class="btn-primary action-authenticate">
+                    Login
+                </button>
+            </form>
+
+            <div style="text-align: center; margin: 20px 0; color: #aaa;">OU</div>
+
+            <div class="social-login">
+                <button id="btn-google-auth" class="social-btn">Usar Google</button>
+                <button id="btn-github-auth" class="social-btn">Usar GitHub</button>
+            </div>
+            
+            <div style="text-align: center; margin-top: 25px;">
+                <span style="font-size: 14px;">Não tem conta? <a href="#" id="link-cadastrar">Cadastre-se aqui</a></span>
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>
